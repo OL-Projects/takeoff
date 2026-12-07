@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prise de quantités — OL · Quantity takeoff</title>
+<meta name="description" content="Prise de quantités à partir de vos plans PDF. 250 $, 48 heures. Quantity takeoff from your plans.">
+<style>
+  :root{--bg:#0e1116;--card:#161b22;--line:#232a34;--ink:#e6edf3;--dim:#9aa7b4;--accent:#4a9a6a;--accent2:#c8a05a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif}
+  .wrap{max-width:840px;margin:0 auto;padding:56px 24px 96px}
+  .kicker{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+  h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:14px 0 12px;letter-spacing:-.02em}
+  .sub{color:var(--dim);font-size:19px;max-width:640px}
+  .prices{display:grid;gap:14px;margin:40px 0 8px}
+  @media(min-width:680px){.prices{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card.featured{border-color:var(--accent)}
+  .card h3{margin:0 0 6px;font-size:15px;color:var(--dim);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .price{font-size:34px;font-weight:700;letter-spacing:-.02em}
+  .price small{font-size:15px;color:var(--dim);font-weight:500}
+  .card p{color:var(--dim);font-size:14px;margin:8px 0 0}
+  .cta{display:inline-block;margin-top:30px;background:var(--accent);color:#06110b;text-decoration:none;
+       font-weight:700;padding:15px 26px;border-radius:11px;font-size:17px}
+  .cta.secondary{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:10px}
+  h2{font-size:20px;margin:52px 0 14px;letter-spacing:-.01em}
+  ul{color:var(--dim);padding-left:20px}
+  li{margin:7px 0}
+  .steps{display:grid;gap:12px;margin-top:16px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .n{width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:var(--accent);color:#06110b;
+     display:grid;place-items:center;font-weight:700;font-size:14px}
+  .step b{display:block;margin-bottom:2px}
+  .step span{color:var(--dim);font-size:14px}
+  footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  a{color:var(--accent)}
+  .lang{float:right;font-size:13px}
+  .en{display:none}
+  body.en .fr{display:none}
+  body.en .en{display:block}
+  .en.inline{display:none}
+  body.en .en.inline{display:inline}
+  .note{color:var(--accent2);font-size:14px;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="lang" href="#" onclick="document.body.classList.toggle('en');return false">FR / EN</a>
+
+  <div class="fr">
+    <div class="kicker">Prise de quantités</div>
+    <h1>Vos plans en PDF.<br>Un tableau de quantités en 48 h.</h1>
+    <p class="sub">Surfaces, linéaires, comptages — avec chaque hypothèse écrite noir sur blanc.
+       Pour entrepreneurs, architectes et estimateurs au Québec.</p>
+  </div>
+  <div class="en">
+    <div class="kicker">Quantity takeoff</div>
+    <h1>Your plans in PDF.<br>A quantity table in 48 hours.</h1>
+    <p class="sub">Areas, linear runs, counts — with every assumption written down.
+       For contractors, architects and estimators.</p>
+  </div>
+
+  <div class="prices">
+    <div class="card featured">
+      <h3 class="fr">Lot unique</h3><h3 class="en">Single scope</h3>
+      <div class="price">250 $ <small>CAD</small></div>
+      <p class="fr">Une discipline · jusqu'à 20 planches · 48 h</p>
+      <p class="en">One trade · up to 20 sheets · 48 h</p>
+    </div>
+    <div class="card">
+      <h3 class="fr">Multi-lots</h3><h3 class="en">Multi scope</h3>
+      <div class="price">600 $ <small>CAD</small></div>
+      <p class="fr">Jusqu'à 4 disciplines · 72 h</p>
+      <p class="en">Up to 4 trades · 72 h</p>
+    </div>
+    <div class="card">
+      <h3 class="fr">Urgence</h3><h3 class="en">Rush</h3>
+      <div class="price">400 $ <small>CAD</small></div>
+      <p class="fr">Lot unique · lendemain matin</p>
+      <p class="en">Single scope · next morning</p>
+    </div>
+  </div>
+
+  <a class="cta" href="https://buy.stripe.com/bJeeVf3QJ24Vdws4Q00Fi00?prefilled_amount=25000">
+    <span class="fr inline">Commander — 250 $</span><span class="en inline">Order — $250</span>
+  </a>
+  <a class="cta secondary" href="mailto:support@olcontrol.com?subject=Prise%20de%20quantit%C3%A9s%20%E2%80%94%20plans%20en%20pi%C3%A8ce%20jointe">
+    <span class="fr inline">Envoyer mes plans</span><span class="en inline">Send my plans</span>
+  </a>
+
+  <div class="fr">
+    <h2>Comment ça marche</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Vous envoyez le PDF</b><span>Aucun compte, aucun appel. Un courriel avec la pièce jointe suffit.</span></div></div>
+      <div class="step"><div class="n">2</div><div><b>Je mesure</b><span>Surfaces, linéaires, comptages — planche par planche.</span></div></div>
+      <div class="step"><div class="n">3</div><div><b>Vous recevez le tableau</b><span>Un chiffrier plus une page qui nomme chaque hypothèse et chaque zone illisible.</span></div></div>
+    </div>
+    <h2>Ce que ce n'est pas</h2>
+    <ul>
+      <li>Pas une soumission, pas un avis d'ingénieur, pas une garantie sur des plans illisibles.</li>
+      <li>Ce que je ne peux pas lire, je le dis — jamais un chiffre inventé.</li>
+      <li>Prix ferme, 7 jours. Si ce n'est pas utile, répondez « non » et je ne réécris plus.</li>
+    </ul>
+  </div>
+
+  <div class="en">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>You send the PDF</b><span>No account, no call. One email with the attachment is enough.</span></div></div>
+      <div class="step"><div class="n">2</div><div><b>I measure</b><span>Areas, linear runs, counts — sheet by sheet.</span></div></div>
+      <div class="step"><div class="n">3</div><div><b>You get the table</b><span>A spreadsheet plus one page naming every assumption and every unreadable area.</span></div></div>
+    </div>
+    <h2>What this is not</h2>
+    <ul>
+      <li>Not a bid, not an engineer's opinion, not a promise about drawings that cannot be read.</li>
+      <li>What I cannot read, I say — never a made-up number.</li>
+      <li>Fixed price, 7 days. If it is not useful, reply "no" and I will not write again.</li>
+    </ul>
+  </div>
+
+  <p class="note fr">Chaque plan est lu par une personne responsable du résultat : OL — Optimization and Logistics (NEQ 2270669312).</p>
+  <p class="note en">Every plan is read by the party accountable for the result: OL — Optimization and Logistics (NEQ 2270669312).</p>
+
+  <footer>
+    OL — Optimization and Logistics · NEQ 2270669312 ·
+    <a href="mailto:support@olcontrol.com">support@olcontrol.com</a>
+  </footer>
+</div>
+</body>
+</html>
