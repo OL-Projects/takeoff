@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deux lots, un projet : 10 394 864 $ à l'Université McGill, deux entrepreneurs différents</title>
+<meta name="description" content="Un même projet, deux lots, deux entrepreneurs, cinq semaines d'écart : 5 946 000 $ en toiture, 4 448 864 $ en portes/cadres/quincaillerie. Données SEAO mesurées en direct.">
+<link rel="canonical" href="https://ol-projects.github.io/takeoff/guides/deux-lots-un-projet.html">
+<style>
+  :root{--bg:#0e1116;--card:#161b22;--line:#232a34;--ink:#e6edf3;--dim:#9aa7b4;--accent:#4a9a6a;--accent2:#c8a05a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+  .kicker{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+  h1{font-size:clamp(28px,4.6vw,42px);line-height:1.16;margin:14px 0 12px;letter-spacing:-.02em}
+  .sub{color:var(--dim);font-size:19px}
+  h2{font-size:20px;margin:46px 0 12px;letter-spacing:-.01em}
+  p{color:#c6d0da}
+  .big{display:grid;gap:12px;margin:34px 0}
+  @media(min-width:640px){.big{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card .n{font-size:28px;font-weight:700;letter-spacing:-.02em}
+  .card .l{color:var(--dim);font-size:14px}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+  .cta{display:inline-block;margin-top:26px;background:var(--accent);color:#06110b;text-decoration:none;
+        font-weight:700;padding:14px 24px;border-radius:11px}
+  a{color:var(--accent)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  .lang{float:right;font-size:13px;cursor:pointer}
+  .en{display:none}
+  body.en .fr{display:none}
+  body.en .en{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="lang" onclick="document.body.classList.toggle('en')">FR / EN</a>
+
+  <div class="fr">
+    <div class="kicker">Données SEAO · vérifiées en direct</div>
+    <h1>Un même projet, deux lots, deux entrepreneurs — zéro recouvrement</h1>
+    <p class="sub">Projet 19-008 — HRV, Nouveau VIC de l'Université McGill. 10 394 864 $ au total,
+    attribués à cinq semaines d'écart, à deux firmes qui n'ont rien en commun sauf le bâtiment.</p>
+
+    <div class="big">
+      <div class="card"><div class="n">5 946 000 $</div><div class="l">Lot 0750 — toiture, pavillon N — GAGNÉ & ROY INC.</div></div>
+      <div class="card"><div class="n">4 448 864 $</div><div class="l">Lot 0810 — portes, cadres et quincaillerie, 4 pavillons — GROUPE LMT INC.</div></div>
+    </div>
+
+    <h2>Pourquoi un seul projet se lit comme deux appels d'offres</h2>
+    <p>On ne soumissionne pas « le projet McGill ». On soumissionne un lot. Le lot 0810, c'est
+    4 448 864 $ de portes, cadres et quincaillerie répartis sur quatre pavillons —
+    en moyenne 1 112 216 $ par pavillon (ma division du total publié, pas un chiffre publié
+    séparément). Presque toute la soumission se joue dans un bordereau de portes et un bordereau de
+    cadres : combien d'ouvertures, quels cadres, quels jeux de quincaillerie.</p>
+    <p>Une erreur de quantité là-dessus n'est pas un arrondi. C'est une soumission perdue, ou un
+    contrat qui saigne pendant deux ans.</p>
+
+    <h2>Comment ces chiffres ont été obtenus</h2>
+    <p>Source brute : les paquets hebdomadaires OCDS du SEAO (donneesquebec.ca), relus en direct au
+    moment de la génération de cette page — pas une copie figée. Avis ocds-ec9k95-20160484
+    (2026-07-23T10:41:36-04:00) et ocds-ec9k95-20152315 (2026-06-15T10:39:06-04:00), champ
+    <code>awards[0].value.amount</code> et <code>awards[0].suppliers[0].name</code>, caractère pour
+    caractère.</p>
+
+    <a class="cta" href="./../index.html">Faire mesurer mes plans — 250 $</a>
+  </div>
+
+  <div class="en">
+    <div class="kicker">SEAO open data · verified live</div>
+    <h1>One project, two lots, two contractors — zero overlap</h1>
+    <p class="sub">Project 19-008 — HRV, Université McGill's new VIC. 10 394 864 $ total, awarded
+    five weeks apart to two firms with nothing in common but the building.</p>
+
+    <div class="big">
+      <div class="card"><div class="n">5 946 000 $</div><div class="l">Lot 0750 — roofing, pavilion N — GAGNÉ & ROY INC.</div></div>
+      <div class="card"><div class="n">4 448 864 $</div><div class="l">Lot 0810 — doors, frames, hardware, 4 pavilions — GROUPE LMT INC.</div></div>
+    </div>
+
+    <h2>Why one project reads as two separate bids</h2>
+    <p>You don't bid "the McGill project". You bid a lot. Lot 0810 is 4 448 864 $ of
+    doors, frames and hardware across four pavilions — an average of 1 112 216 $ per
+    pavilion (my own division of the published total, not a separately published figure). Almost the
+    entire bid lives in a door schedule and a frame schedule: how many openings, which frame types,
+    which hardware sets.</p>
+    <p>A quantity error there is not a rounding error. It's a lost bid, or a contract that bleeds for
+    two years.</p>
+
+    <h2>Method</h2>
+    <p>Raw source: SEAO's weekly OCDS packages (donneesquebec.ca), read live at the moment this page
+    was generated — not a frozen copy. Releases ocds-ec9k95-20160484 (2026-07-23T10:41:36-04:00) and
+    ocds-ec9k95-20152315 (2026-06-15T10:39:06-04:00), fields <code>awards[0].value.amount</code> and
+    <code>awards[0].suppliers[0].name</code>, matched exactly.</p>
+
+    <a class="cta" href="./../index.html">Have my plans measured — $250</a>
+  </div>
+
+  <footer>
+    OL — Optimization and Logistics · NEQ 2270669312 ·
+    <a href="mailto:support@olcontrol.com">support@olcontrol.com</a> ·
+    <a href="../index.html">takeoff</a>
+  </footer>
+</div>
+</body>
+</html>
